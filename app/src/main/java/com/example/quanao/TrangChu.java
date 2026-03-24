@@ -36,9 +36,13 @@ public class TrangChu extends AppCompatActivity {
         list = new ArrayList<>();
 
         list.add(new SanPham(R.drawable.ao1,"Áo thun nữ","199.000đ"));
-        list.add(new SanPham(R.drawable.vay,"Váy hoa","250.000đ"));
-        list.add(new SanPham(R.drawable.jen,"Quần jean","350.000đ"));
+        list.add(new SanPham(R.drawable.vay,"Áo SocCaRo","250.000đ"));
 
+        list.add(new SanPham(R.drawable.ao1,"Áo Thun bé gấu","199.000đ"));
+        list.add(new SanPham(R.drawable.vay,"Váy đen","350.000đ"));
+
+        list.add(new SanPham(R.drawable.ao1,"Áo Xanh","150.000đ"));
+        list.add(new SanPham(R.drawable.vay,"Chân váy ngắn","350.000đ"));
         adapter = new SanPhamAdapter(list);
 
         rvSanPham.setLayoutManager(new GridLayoutManager(this,2));
@@ -60,7 +64,7 @@ public class TrangChu extends AppCompatActivity {
             if (id == R.id.nav_home) {
                 return true; // đang ở trang chủ
             }
-            else if (id == R.id.nav_product) {
+            else if (id == R.id.nav_search) {
                 startActivity(new Intent(TrangChu.this, Tatcasanpham.class));
                 return true;
             }

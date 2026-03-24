@@ -27,12 +27,12 @@ public class Tatcasanpham extends AppCompatActivity {
 
         list = new ArrayList<>();
 
-        list.add(new SanPham(R.drawable.ao1,"Áo thun nữ","199.000đ"));
-        list.add(new SanPham(R.drawable.vay,"Váy hoa","250.000đ"));
-        list.add(new SanPham(R.drawable.jen,"Quần jean","350.000đ"));
-        list.add(new SanPham(R.drawable.ao1,"Áo sơ mi","220.000đ"));
-        list.add(new SanPham(R.drawable.vay,"Váy nữ","280.000đ"));
-        list.add(new SanPham(R.drawable.jen,"Quần jean nam","390.000đ"));
+        list.add(new SanPham(R.drawable.aosoccaro,"Áo SoCaRo","199.000đ"));
+        list.add(new SanPham(R.drawable.aothunbegau,"Áo thun bé gấu","250.000đ"));
+        list.add(new SanPham(R.drawable.chanvayngan,"Chân váy ngăn","350.000đ"));
+        list.add(new SanPham(R.drawable.vayden,"Váy đen","220.000đ"));
+        list.add(new SanPham(R.drawable.vayxanh,"Váy xanh","280.000đ"));
+        list.add(new SanPham(R.drawable.vaytrang,"Quần jean nam","390.000đ"));
 
         adapter = new SanPhamAdapter(list);
 
